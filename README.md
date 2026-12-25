@@ -1,16 +1,31 @@
-# React + Vite
+# Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About the Project
+Employee Management System is a desktop-based application developed using Java Swing and MySQL. It helps manage employee records efficiently through a user-friendly graphical interface.
 
-Currently, two official plugins are available:
+## Features
+- Login Authentication
+- Add New Employee
+- Update Employee Details
+- Delete Employee Records
+- View Employee Information
+- MySQL Database Connectivity
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- Java
+- Java Swing
+- JDBC
+- MySQL
+- IntelliJ IDEA
 
-## React Compiler
+## Installation and Setup
+1. Clone the repository.
+2. Open the project in IntelliJ IDEA.
+3. Configure JDK.
+4. Add MySQL Connector/J to the project.
+5. Create the employee management database.
+6. Configure database connection credentials.
+7. Run the main Java class.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Author
+Aman Rajbhar
